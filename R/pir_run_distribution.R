@@ -1,4 +1,4 @@
-#' Do multiple \link{pirouette} runs off a distribition of phylogenies
+#' Do multiple \link{pirouette} runs off a distribution of phylogenies
 #'
 #' This is a simple convenience functions: supply a phylogeny generator
 #' function and one or more  \link{pirouette} parameter sets.

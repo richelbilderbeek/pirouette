@@ -1,0 +1,19 @@
+# Only the website (in the 'docs' folder) is checked
+site/**
+/.github/ISSUE_TEMPLATE/bug_report.md
+/.github/ISSUE_TEMPLATE/custom.md
+/.github/ISSUE_TEMPLATE/feature_request.md
+/.github/pull_request_template.md
+/CODE_OF_CONDUCT.md
+/CONTRIBUTING.md
+/NEWS.md
+/README.md
+/doc/README.md
+/doc/code_of_conduct.md
+/doc/examples.md
+/doc/faq.md
+/doc/how_to_set_up_experiments.md
+/doc/install.md
+/doc/interpretation.md
+/pics/README.md
+/scripts/README.md

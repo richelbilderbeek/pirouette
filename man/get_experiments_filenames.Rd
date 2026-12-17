@@ -2,7 +2,7 @@
 % Please edit documentation in R/get_experiments_filenames.R
 \name{get_experiments_filenames}
 \alias{get_experiments_filenames}
-\title{Extract the filesnames in the experiments}
+\title{Extract the filenames in the experiments}
 \usage{
 get_experiments_filenames(experiments)
 }
@@ -30,7 +30,7 @@ one has to be the first in the list. See also:
 a character vector
 }
 \description{
-Extract the filesnames in the experiments
+Extract the filenames in the experiments
 }
 \examples{
 if (beautier::is_on_ci()) {

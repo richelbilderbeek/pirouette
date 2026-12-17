@@ -2,7 +2,7 @@
 % Please edit documentation in R/pir_run_distribution.R
 \name{pir_run_distribution}
 \alias{pir_run_distribution}
-\title{Do multiple \link{pirouette} runs off a distribition of phylogenies}
+\title{Do multiple \link{pirouette} runs off a distribution of phylogenies}
 \usage{
 pir_run_distribution(sim_phylo_fun, pir_paramses)
 }

@@ -52,3 +52,6 @@ inst/extdata/alignment_evidence.fas
 *.fas
 example_.*/
 
+
+site/
+wordlist.dic

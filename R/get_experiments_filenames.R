@@ -1,4 +1,4 @@
-#' Extract the filesnames in the experiments
+#' Extract the filenames in the experiments
 #' @inheritParams default_params_doc
 #' @return a character vector
 #' @author Richèl J.C. Bilderbeek
