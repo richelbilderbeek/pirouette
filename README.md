@@ -1,5 +1,4 @@
-# pirouette
-
+# pirouette <img src="man/figures/logo.svg" align="right" height="139" alt="pirouette logo" />
 Branch   |[![GitHub Actions](man/figures/GitHubActions.png)](https://github.com/richelbilderbeek/pirouette/actions)   |[![Codecov logo](man/figures/Codecov.png)](https://www.codecov.io)
 ---------|------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 `master` |![R-CMD-check](https://github.com/richelbilderbeek/pirouette/workflows/R-CMD-check/badge.svg?branch=master) |[![codecov.io](https://codecov.io/github/richelbilderbeek/pirouette/coverage.svg?branch=master)](https://codecov.io/github/richelbilderbeek/pirouette/branch/master)

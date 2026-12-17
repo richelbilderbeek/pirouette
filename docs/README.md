@@ -1,6 +1,6 @@
 # pirouette
 
-![pirouette logo](images/pirouette_logo_50.png)
+![pirouette logo](logo.svg){ align=right width="139" }
 ![Errors](images/errors_125.png)
 
 `pirouette` is an R package that estimates the error BEAST2 makes from a given

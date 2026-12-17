@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo of the pirouette R package: a hexagon sticker, 43.9 x 50.8 mm -->
+<svg xmlns="http://www.w3.org/2000/svg" width="518.6" height="600" viewBox="0 0 518.6 600">
+  <title>pirouette</title>
+  <!-- Hexagon with border -->
+  <polygon points="259.3,6 513.4,153 513.4,447 259.3,594 5.2,447 5.2,153"
+           fill="#1f5fae" stroke="#b8bdc3" stroke-width="12" stroke-linejoin="round"/>
+
+  <!-- A phylogeny that makes a pirouette -->
+  <path d="M 318.0 167.8 A 118 118 0 1 1 175.6 186.6" fill="none"
+        stroke="#d9dde1" stroke-width="16" stroke-linecap="round"/>
+  <polygon points="196.8,165.3 191.1,202.1 160.0,171.0"
+           fill="#d9dde1" transform="rotate(0)"/>
+  <path d="M 195.0 272.8 H 213.8 M 213.8 242.5 V 303.0 M 213.8 242.5 H 251.2 M 251.2 226.0 V 259.0 M 251.2 226.0 H 320.0 M 251.2 259.0 H 320.0 M 213.8 303.0 H 270.0 M 270.0 286.5 V 319.5 M 270.0 286.5 H 320.0 M 270.0 319.5 H 320.0" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="320.0" cy="226.0" r="9.9" fill="#ffffff"/><circle cx="320.0" cy="259.0" r="9.9" fill="#ffffff"/><circle cx="320.0" cy="286.5" r="9.9" fill="#ffffff"/><circle cx="320.0" cy="319.5" r="9.9" fill="#ffffff"/>
+
+  <!-- Name of the package -->
+  <text x="259.3" y="478" text-anchor="middle"
+        font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="bold"
+        font-size="66" fill="#ffffff">pirouette</text>
+</svg>
