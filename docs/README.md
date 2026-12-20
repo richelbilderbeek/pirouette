@@ -57,5 +57,4 @@ Sure, just add an Issue. Or send an email.
 
 ## Links
 
-* [Source code](https://github.com/richelbilderbeek/pirouette)
 * [Functions](functions.md)
