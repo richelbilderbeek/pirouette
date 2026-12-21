@@ -1,12 +1,12 @@
 Package: pirouette
 Type: Package
 Title: Create a Bayesian Posterior from a Phylogeny
-Version: 1.6.8
+Version: 1.6.10
 Authors@R: c(
-  person("Richèl J.C.", "Bilderbeek", email = "richel@richelbilderbeek.nl", role = c("aut", "cre"), comment = c(ORCID = "0000-0003-1107-7049")),
+  person("Richèl J.C.", "Bilderbeek", email = "rjcbilderbeek@gmail.com", role = c("aut", "cre"), comment = c(ORCID = "0000-0003-1107-7049")),
   person("Giovanni", "Laudanno", email = "glaudanno@gmail.com",   role = "aut"),
   person("Thijs", "Janzen", role = "ctb"))
-Maintainer: Richèl J.C. Bilderbeek <richel@richelbilderbeek.nl>
+Maintainer: Richèl J.C. Bilderbeek <rjcbilderbeek@gmail.com>
 Description: 
     Theoretical biologists are interested in measuring the extent
     at which we can measure the truth. This package allows to
@@ -24,8 +24,8 @@ URL: https://github.com/richelbilderbeek/pirouette/
 BugReports: https://github.com/richelbilderbeek/pirouette/issues
 Imports:
     ape,
-    beautier (>= 2.6.2),
-    beastier (>= 2.4.6),
+    beautier (>= 2.6.11),
+    beastier (>= 2.5),
     babette (>= 2.1.1),
     DDD,
     forcats,
@@ -49,7 +49,6 @@ Suggests:
     dplyr,
     ggplot2,
     knitr,
-    lintr,
     markdown,
     nLTT (>= 1.4.3),
     rappdirs,

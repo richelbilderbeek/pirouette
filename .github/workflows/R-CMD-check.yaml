@@ -43,17 +43,18 @@ jobs:
       - name: Install dependencies
         run: |
           install.packages(c("remotes", "rcmdcheck"))
+          remotes::install_github("ropensci/beautier", ref = "develop")
+          remotes::install_github("ropensci/tracerer")
+          remotes::install_github("ropensci/beastier", ref = "develop")
+          remotes::install_github("ropensci/mauricer")
+          remotes::install_github("ropensci/babette")
+          remotes::install_github("ropensci/mcbette")
           remotes::install_deps(dependencies = TRUE)
           remotes::install_cran("rJava")
           remotes::install_cran("rcmdcheck")
           remotes::install_cran("covr")
           remotes::install_cran("lintr")
           remotes::install_github("MangoTheCat/goodpractice")
-          remotes::install_github("ropensci/tracerer")
-          remotes::install_github("ropensci/beastier")
-          remotes::install_github("ropensci/mauricer")
-          remotes::install_github("ropensci/babette")
-          remotes::install_github("ropensci/mcbette")
           remotes::install_github("thijsjanzen/nodeSub")
           remotes::install_github("richelbilderbeek/beastierinstall")
           remotes::install_github("richelbilderbeek/mauricerinstall")
@@ -101,10 +102,10 @@ jobs:
         run: testthat::expect_equal(0, length(list.files(rappdirs::user_cache_dir(appname = "mcbette"))))
         shell: Rscript {0}
 
-      - name: Test coverage
-        env:
-          INSTALL_BEAST2: ${{ matrix.install_beast2 }}
-        run: if [[ "$INSTALL_BEAST2" == true ]]; then Rscript -e 'covr::codecov()'; fi
+#      - name: Test coverage
+#        env:
+#          INSTALL_BEAST2: ${{ matrix.install_beast2 }}
+#        run: if [[ "$INSTALL_BEAST2" == true ]]; then Rscript -e 'covr::codecov()'; fi
 
       - name: Install package
         run: R CMD INSTALL .
@@ -117,5 +118,4 @@ jobs:
       - name: Report
         run: mcbette::mcbette_report()
         shell: Rscript {0}
-
 

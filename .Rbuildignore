@@ -21,3 +21,4 @@
 ^\.wordlist\.txt$
 ^wordlist\.dic$
 ^\.github$
+^CITATION\.cff$
