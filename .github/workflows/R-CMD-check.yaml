@@ -43,6 +43,9 @@ jobs:
       - name: Install dependencies
         run: |
           install.packages(c("remotes", "rcmdcheck"))
+          # 'pryr' and 'TESS' are not available on CRAN anymore
+          remotes::install_github("cran/pryr")
+          remotes::install_github("cran/TESS")
           remotes::install_github("ropensci/beautier", ref = "develop")
           remotes::install_github("ropensci/tracerer")
           remotes::install_github("ropensci/beastier", ref = "develop")
@@ -62,13 +65,13 @@ jobs:
 
       - name: Install BEAST2
         env:
-          INSTALL_BEAST2_NS: ${{ matrix.install_beast2_ns }}
-        run: if [[ "$INSTALL_BEAST2_NS" == true ]]; then Rscript -e 'beastierinstall::install_beast2()'; fi
+          INSTALL_BEAST2: ${{ matrix.install_beast2 }}
+        run: if [[ "$INSTALL_BEAST2" == true ]]; then Rscript -e 'beastierinstall::install_beast2()'; fi
 
       - name: Install BEAST2 NS package
         env:
-          INSTALL_BEAST2_NS: ${{ matrix.install_beast2_ns }}
-        run: if [[ "$INSTALL_BEAST2_NS" == true ]]; then Rscript -e 'mauricerinstall::install_beast2_pkg("NS")'; fi
+          INSTALL_BEAST2: ${{ matrix.install_beast2 }}
+        run: if [[ "$INSTALL_BEAST2" == true ]]; then Rscript -e 'mauricerinstall::install_beast2_pkg("NS")'; fi
 
       - name: Check
         run: rcmdcheck::rcmdcheck(args = "--no-manual", error_on = "error")
@@ -102,10 +105,10 @@ jobs:
         run: testthat::expect_equal(0, length(list.files(rappdirs::user_cache_dir(appname = "mcbette"))))
         shell: Rscript {0}
 
-#      - name: Test coverage
-#        env:
-#          INSTALL_BEAST2: ${{ matrix.install_beast2 }}
-#        run: if [[ "$INSTALL_BEAST2" == true ]]; then Rscript -e 'covr::codecov()'; fi
+      - name: Test coverage
+        env:
+          INSTALL_BEAST2: ${{ matrix.install_beast2 }}
+        run: if [[ "$INSTALL_BEAST2" == true ]]; then Rscript -e 'covr::codecov()'; fi
 
       - name: Install package
         run: R CMD INSTALL .
