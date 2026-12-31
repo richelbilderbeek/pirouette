@@ -602,3 +602,9 @@ twin_alignment <- pirouette::sim_twin_alignment(
 )
 ape::image.DNAbin(twin_alignment, main = "Twin alignment", legend = FALSE)
 ```
+
+## Cleanup
+
+```{r cleanup}
+beastier::remove_beaustier_folders()
+```

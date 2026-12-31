@@ -371,3 +371,9 @@ if (rappdirs::app_dir()$os != "win" &&
   ggplot(data = df, aes(x = Sample, y = likelihood)) + geom_line()
 }
 ```
+
+## Cleanup
+
+```{r cleanup}
+beastier::remove_beaustier_folders()
+```

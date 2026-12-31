@@ -89,3 +89,9 @@ babette::plot_densitree(
   alpha = 0.5
 )
 ```
+
+## Cleanup
+
+```{r cleanup}
+beastier::remove_beaustier_folders()
+```

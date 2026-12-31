@@ -251,3 +251,9 @@ if (rappdirs::app_dir()$os != "win" &&
   pirouette::pir_plot(df)
 }
 ```
+
+## Cleanup
+
+```{r cleanup}
+beastier::remove_beaustier_folders()
+```

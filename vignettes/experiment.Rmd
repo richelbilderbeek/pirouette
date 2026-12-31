@@ -147,3 +147,9 @@ if (rappdirs::app_dir()$os != "win" && beastier::is_beast2_installed()) {
   ) + ggplot2::geom_violin()
 }
 ```
+
+## Cleanup
+
+```{r cleanup}
+beastier::remove_beaustier_folders()
+```
