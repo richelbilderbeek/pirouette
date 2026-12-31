@@ -64,6 +64,11 @@ if (rappdirs::app_dir()$os != "win" &&
     evidence_filename = get_temp_evidence_filename()
   )
 }
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \author{
 Richèl J.C. Bilderbeek

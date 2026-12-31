@@ -35,6 +35,11 @@
 #'     pir_plot(pir_out)
 #'   }
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 #' @author Richèl J.C. Bilderbeek
 create_alignment_params <- function(

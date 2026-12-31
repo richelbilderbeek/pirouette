@@ -39,6 +39,11 @@
 #'     )
 #'   )
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 errorses_to_data_frame <- function(
   errorses,

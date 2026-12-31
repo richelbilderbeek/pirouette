@@ -23,6 +23,11 @@
 #'     evidence_filename = get_temp_evidence_filename()
 #'   )
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 est_evidences <- function(
   fasta_filename,

@@ -33,6 +33,11 @@
 #'   }
 #'
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 create_cand_experiment <- function(
   inference_conditions = create_inference_conditions(

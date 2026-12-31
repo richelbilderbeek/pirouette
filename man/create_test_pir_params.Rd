@@ -74,6 +74,11 @@ if (rappdirs::app_dir()$os != "win" &&
   )
   pir_plot(pir_out)
 }
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \seealso{
 Use \link{create_test_pir_params_setup} to create

@@ -34,6 +34,11 @@ pir_outs[[2]] <- pir_outs[[1]]
 
 # Plot the (fake) output
 pir_plots(pir_outs)
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \author{
 Richèl J.C. Bilderbeek

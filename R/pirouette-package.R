@@ -31,6 +31,11 @@
 #'     create_test_pir_run_output()
 #'   }
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @note
 #'   These abbeviations are commonly used throughout the package:
 #'   \itemize{

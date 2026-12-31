@@ -12,8 +12,12 @@ test_that("returns a multiPhylo", {
   )
   expect_true(file.exists(alignment_params$fasta_filename))
 
-  tracelog_filename <- tempfile(tmpdir = rappdirs::user_cache_dir())
-  treelog_filename <- tempfile(tmpdir = rappdirs::user_cache_dir())
+  tracelog_filename <- tempfile(
+    tmpdir = path.expand(rappdirs::user_cache_dir())
+  )
+  treelog_filename <- tempfile(
+    tmpdir = path.expand(rappdirs::user_cache_dir())
+  )
   experiment <- create_test_experiment(
     inference_model = beautier::create_test_inference_model(
       mcmc = beautier::create_test_mcmc(

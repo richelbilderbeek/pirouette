@@ -40,6 +40,11 @@ pir_plot(
 
 # Check cleanup by other functions
 beastier::check_empty_beaustier_folders()
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \author{
 Richèl J.C. Bilderbeek

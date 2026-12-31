@@ -24,6 +24,11 @@
 #'     check_pir_out(pir_out)
 #'   }
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @seealso
 #' \itemize{
 #'   \item Use \link{pir_run} for a single \link{pirouette} run.

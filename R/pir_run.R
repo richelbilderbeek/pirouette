@@ -35,6 +35,11 @@
 #'     create_test_pir_run_output()
 #'   }
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 pir_run <- function(
   phylogeny,

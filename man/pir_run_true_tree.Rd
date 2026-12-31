@@ -39,6 +39,11 @@ if (beautier::is_on_ci()) {
     )
   }
 }
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \author{
 Richèl J.C. Bilderbeek, Giovanni Laudanno
