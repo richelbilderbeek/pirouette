@@ -36,6 +36,11 @@ if (beautier::is_on_ci()) {
     rm_pir_param_files(pir_params)
   }
 }
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \author{
 Richèl J.C. Bilderbeek

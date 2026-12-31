@@ -30,6 +30,11 @@ to be used for testing, but with more data
       n_errors = 1e2
     )
   )
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \author{
 Giovanni Laudanno, Richèl J.C. Bilderbeek

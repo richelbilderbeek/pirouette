@@ -22,6 +22,11 @@
 #' @author Richèl J.C. Bilderbeek
 #' @examples
 #' check_pir_out(create_test_pir_run_output())
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 check_pir_out <- function(
   pir_out

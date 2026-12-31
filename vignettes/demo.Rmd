@@ -251,3 +251,9 @@ Here we plot the error:
 ```{r fig.width=7, fig.height=7}
 pir_plot(errors)
 ```
+
+## Cleanup
+
+```{r cleanup}
+beastier::remove_beaustier_folders()
+```

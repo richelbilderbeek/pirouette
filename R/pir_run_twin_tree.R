@@ -43,6 +43,11 @@
 #'     pir_params = pir_params
 #'   )
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 pir_run_twin_tree <- function(
   twin_phylogeny,

@@ -25,6 +25,11 @@
 #'
 #' # Check cleanup by other functions
 #' beastier::check_empty_beaustier_folders()
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 create_test_pir_run_output <- function(
   add_twin = FALSE,
@@ -70,6 +75,11 @@ create_test_pir_run_output <- function(
 #'       n_errors = 1e2
 #'     )
 #'   )
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 create_test_pir_run_output2 <- function(
   add_twin = FALSE,

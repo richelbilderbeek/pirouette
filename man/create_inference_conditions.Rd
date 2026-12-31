@@ -93,7 +93,7 @@ if (beautier::is_on_ci()) {
   # only when BEAST2 is installed
   if (beautier::is_on_ci() &&
     beastier::is_beast2_installed() &&
-    is_beast2_ns_pkg_installed()
+    mauricer::is_beast2_ns_pkg_installed()
   ) {
     pir_out <- pir_run(
       phylogeny = ape::read.tree(text = "((A:2, B:2):1, C:3);"),
@@ -101,6 +101,11 @@ if (beautier::is_on_ci()) {
     )
     pir_plot(pir_out)
   }
+}
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
 }
 }
 \author{

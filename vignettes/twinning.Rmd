@@ -157,7 +157,7 @@ if (rappdirs::app_dir()$os != "win" &&
     beastier::is_beast2_installed() &&
     mauricer::is_beast2_ns_pkg_installed()
 ) {
-  check_file_exists(pir_params$alignment_params$fasta_filename)
+  beautier::check_file_exists(pir_params$alignment_params$fasta_filename)
   ape::image.DNAbin(
     ape::read.FASTA(file = pir_params$alignment_params$fasta_filename)
   )
@@ -184,7 +184,7 @@ if (rappdirs::app_dir()$os != "win" &&
       pir_params$alignment_params$fasta_filename
     )
   )
-  check_file_exists(treelog_filename)
+  beautier::check_file_exists(treelog_filename)
   babette::plot_densitree(tracerer::parse_beast_trees(treelog_filename))
 }
 ```
@@ -210,7 +210,7 @@ if (rappdirs::app_dir()$os != "win" &&
 ) {
   experiment <- pir_params$experiments[[2]]
   trees_filename <- experiment$inference_model$mcmc$treelog$filename
-  check_file_exists(trees_filename)
+  beautier::check_file_exists(trees_filename)
   babette::plot_densitree(tracerer::parse_beast_trees(trees_filename))
 }
 ```
@@ -235,7 +235,7 @@ if (rappdirs::app_dir()$os != "win" &&
       )
     }
 
-  check_file_exists(
+  beautier::check_file_exists(
     pir_params$experiments[[1]]$inference_model$mcmc$tracelog$filename
   )
   df <- tracerer::parse_beast_tracelog_file(
@@ -255,7 +255,7 @@ if (rappdirs::app_dir()$os != "win" &&
 ) {
   experiment <- pir_params$experiments[[2]]
   log_filename <- experiment$inference_model$mcmc$tracelog$filename
-  check_file_exists(log_filename)
+  beautier::check_file_exists(log_filename)
   df <- tracerer::parse_beast_tracelog_file(log_filename)
   ggplot(data = df, aes(x = Sample, y = likelihood)) + geom_line()
 }
@@ -284,7 +284,7 @@ if (rappdirs::app_dir()$os != "win" &&
     beastier::is_beast2_installed() &&
     mauricer::is_beast2_ns_pkg_installed()
 ) {
-  check_file_exists(pir_params$twinning_params$twin_alignment_filename)
+  beautier::check_file_exists(pir_params$twinning_params$twin_alignment_filename)
   ape::image.DNAbin(
     ape::read.FASTA(file = pir_params$twinning_params$twin_alignment_filename)
   )
@@ -302,7 +302,7 @@ if (rappdirs::app_dir()$os != "win" &&
   trees_filename <- to_twin_filename(
     pir_params$experiments[[1]]$inference_model$mcmc$treelog$filename
   )
-  check_file_exists(trees_filename)
+  beautier::check_file_exists(trees_filename)
   babette::plot_densitree(
     tracerer::parse_beast_trees(trees_filename)
   )
@@ -317,7 +317,7 @@ if (rappdirs::app_dir()$os != "win" &&
     mauricer::is_beast2_ns_pkg_installed()
 ) {
   twin_evidence_filename <- pir_params$twinning_params$twin_evidence_filename
-  check_file_exists(twin_evidence_filename)
+  beautier::check_file_exists(twin_evidence_filename)
   knitr::kable(readr::read_csv(twin_evidence_filename))
 }
 ```
@@ -333,7 +333,7 @@ if (rappdirs::app_dir()$os != "win" &&
   trees_filename <- to_twin_filename(
     pir_params$experiments[[2]]$inference_model$mcmc$treelog$filename
   )
-  check_file_exists(trees_filename)
+  beautier::check_file_exists(trees_filename)
   babette::plot_densitree(tracerer::parse_beast_trees(trees_filename))
 }
 ```
@@ -349,7 +349,7 @@ if (rappdirs::app_dir()$os != "win" &&
   log_filename <- to_twin_filename(
     pir_params$experiments[[2]]$inference_model$mcmc$tracelog$filename
     )
-  check_file_exists(log_filename)
+  beautier::check_file_exists(log_filename)
   df <- tracerer::parse_beast_tracelog_file(log_filename)
   ggplot(data = df, aes(x = Sample, y = likelihood)) + geom_line()
 }
@@ -366,8 +366,14 @@ if (rappdirs::app_dir()$os != "win" &&
   log_filename <- to_twin_filename(
     pir_params$experiments[[2]]$inference_model$mcmc$tracelog$filename
   )
-  check_file_exists(log_filename)
+  beautier::check_file_exists(log_filename)
   df <- tracerer::parse_beast_tracelog_file(log_filename)
   ggplot(data = df, aes(x = Sample, y = likelihood)) + geom_line()
 }
+```
+
+## Cleanup
+
+```{r cleanup}
+beastier::remove_beaustier_folders()
 ```

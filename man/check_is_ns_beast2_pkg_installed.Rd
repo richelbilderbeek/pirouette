@@ -16,12 +16,12 @@ Will \link{stop} if not.
 library(babette)
 
 # We need BEAST2 installed
-if (is_beast2_installed()) {
+if (beastier::is_beast2_installed()) {
 
  # Check cleanup by other functions
  beastier::check_empty_beaustier_folders()
 
-  if (is_beast2_ns_pkg_installed()) {
+  if (mauricer::is_beast2_ns_pkg_installed()) {
     # No error If NS is installed
     if (beautier::is_on_ci()) {
       check_is_ns_beast2_pkg_installed()

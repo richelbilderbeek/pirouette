@@ -6,7 +6,9 @@ test_that("use", {
   run_if <- "always"
   do_measure_evidence <- FALSE
   inference_model <- beautier::create_inference_model(
-    tipdates_filename = "something_special.csv"
+    tipdates_filename = beautier::get_beautier_path(
+      "test_output_0_tipdates.tsv"
+    )
   )
   beast2_options <- beastier::create_beast2_options(rng_seed = 42)
 
@@ -36,7 +38,9 @@ test_that("use", {
   run_if <- "best_candidate"
   do_measure_evidence <- FALSE
   inference_model <- beautier::create_inference_model(
-    tipdates_filename = "something_special.csv"
+    tipdates_filename = beautier::get_beautier_path(
+      "test_output_0_tipdates.tsv"
+    )
   )
   beast2_options <- beastier::create_beast2_options(rng_seed = 42)
 

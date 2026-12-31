@@ -25,6 +25,11 @@
 #'   add_best = TRUE
 #' )
 #' convert_pir_out_to_long(pir_out)
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 convert_pir_out_to_long <- function(
   pir_out,

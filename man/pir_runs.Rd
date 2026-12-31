@@ -40,6 +40,11 @@ if (beautier::is_on_ci() && beastier::is_beast2_installed()) {
     check_pir_out(pir_out)
   }
 }
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \seealso{
 \itemize{

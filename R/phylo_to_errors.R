@@ -44,6 +44,11 @@
 #'     )
 #'   }
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 phylo_to_errors <- function(
   phylogeny,

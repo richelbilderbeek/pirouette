@@ -7,7 +7,7 @@
 #' if (rappdirs::app_dir()$os != "win" &&
 #'   beautier::is_on_ci() &&
 #'   beastier::is_beast2_installed() &&
-#'   is_beast2_ns_pkg_installed()
+#'   mauricer::is_beast2_ns_pkg_installed()
 #' ) {
 #'   fasta_filename <- system.file(
 #'     "extdata", "alignment.fas", package = "pirouette"
@@ -19,8 +19,14 @@
 #'   # Collect the evidences
 #'   est_evidences(
 #'     fasta_filename = fasta_filename,
-#'     experiments = experiments
+#'     experiments = experiments,
+#'     evidence_filename = get_temp_evidence_filename()
 #'   )
+#' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
 #' }
 #' @export
 est_evidences <- function(

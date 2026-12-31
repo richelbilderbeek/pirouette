@@ -109,6 +109,11 @@
 #'
 #'   }
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 pir_to_pics <- function(
   phylogeny,

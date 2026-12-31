@@ -14,6 +14,11 @@
 #'
 #' # Plot the (fake) output
 #' pir_plots(pir_outs)
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 pir_plots <- function( # nolint indeed high cyclomatic complexity, will fix after getting correct code
   pir_outs,

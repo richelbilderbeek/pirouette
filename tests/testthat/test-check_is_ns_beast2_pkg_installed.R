@@ -8,7 +8,7 @@ test_that("use", {
 
   # Uninstall
   if (mauricer::is_beast2_ns_pkg_installed()) {
-    mauricer::uninstall_beast2_pkg("NS")
+    mauricerinstall::uninstall_beast2_pkg("NS")
   }
   testthat::expect_true(!mauricer::is_beast2_ns_pkg_installed())
 

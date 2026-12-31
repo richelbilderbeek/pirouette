@@ -23,6 +23,11 @@ pir_out <- create_test_pir_run_output(
   add_best = TRUE
 )
 pir_plot(pir_out)
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \seealso{
 \itemize{

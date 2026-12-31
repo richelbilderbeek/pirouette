@@ -57,6 +57,11 @@ if (beautier::is_on_ci() && beastier::is_beast2_installed()) {
     pir_params = pir_params
   )
 }
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \author{
 Richèl J.C. Bilderbeek, Giovanni Laudanno

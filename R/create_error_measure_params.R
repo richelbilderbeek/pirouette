@@ -37,6 +37,11 @@
 #'     pir_plot(pir_out)
 #'   }
 #' }
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 #' @author Richèl J.C. Bilderbeek, Giovanni Laudanno
 create_error_measure_params <- function(

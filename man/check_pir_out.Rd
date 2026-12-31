@@ -32,6 +32,11 @@ A \code{pir_out} contains:
 }
 \examples{
 check_pir_out(create_test_pir_run_output())
+
+# Cleanup
+if (beautier::is_on_ci()) {
+  beastier::remove_beaustier_folders()
+}
 }
 \author{
 Richèl J.C. Bilderbeek

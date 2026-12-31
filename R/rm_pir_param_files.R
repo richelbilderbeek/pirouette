@@ -18,6 +18,11 @@
 #'       phylogeny = ape::read.tree(text = "((A:2, B:2):1, C:3);"),
 #'       pir_params = pir_params
 #'     )
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #"
 #'     # Removing the files
 #'     rm_pir_param_files(pir_params)

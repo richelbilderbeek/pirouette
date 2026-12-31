@@ -17,6 +17,11 @@
 #'   add_best = TRUE
 #' )
 #' pir_plot(pir_out)
+#'
+#' # Cleanup
+#' if (beautier::is_on_ci()) {
+#'   beastier::remove_beaustier_folders()
+#' }
 #' @export
 pir_plot <- function(
   pir_out,
