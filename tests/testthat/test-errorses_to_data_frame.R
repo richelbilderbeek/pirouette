@@ -29,9 +29,9 @@ test_that("use", {
     errorses = errorses,
     experiments = list(pir_params$experiments[[1]]),
     marg_liks = create_test_marg_liks(
-      site_models = list(create_jc69_site_model()),
-      clock_models = list(create_strict_clock_model()),
-      tree_priors = list(create_yule_tree_prior())
+      site_models = list(beautier::create_jc69_site_model()),
+      clock_models = list(beautier::create_strict_clock_model()),
+      tree_priors = list(beautier::create_yule_tree_prior())
     )
   )
   expect_true(is.data.frame(df))
@@ -79,9 +79,9 @@ test_that("abuse", {
       errorses = errorses,
       experiments = pir_params$experiments,
       marg_liks = create_test_marg_liks(
-        site_models = list(create_jc69_site_model()),
-        clock_models = list(create_strict_clock_model()),
-        tree_priors = list(create_yule_tree_prior())
+        site_models = list(beautier::create_jc69_site_model()),
+        clock_models = list(beautier::create_strict_clock_model()),
+        tree_priors = list(beautier::create_yule_tree_prior())
       )
     ),
     "Lengths between errorses differ \\(4 vs 2\\)"

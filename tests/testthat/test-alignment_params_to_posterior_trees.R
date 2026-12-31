@@ -15,10 +15,10 @@ test_that("returns a multiPhylo", {
   tracelog_filename <- tempfile(tmpdir = rappdirs::user_cache_dir())
   treelog_filename <- tempfile(tmpdir = rappdirs::user_cache_dir())
   experiment <- create_test_experiment(
-    inference_model = create_test_inference_model(
-      mcmc = create_test_mcmc(
-        tracelog = create_test_tracelog(filename = tracelog_filename),
-        treelog = create_test_treelog(filename = treelog_filename)
+    inference_model = beautier::create_test_inference_model(
+      mcmc = beautier::create_test_mcmc(
+        tracelog = beautier::create_test_tracelog(filename = tracelog_filename),
+        treelog = beautier::create_test_treelog(filename = treelog_filename)
       )
     )
   )

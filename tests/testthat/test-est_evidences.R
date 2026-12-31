@@ -14,7 +14,8 @@ test_that("use, 2 candidates", {
 
   df <- est_evidences(
     fasta_filename = fasta_filename,
-    experiments = experiments
+    experiments = experiments,
+    evidence_filename = get_temp_evidence_filename()
   )
   expect_true(all(!is.na(df$marg_log_lik)))
   expect_true(all(!is.na(df$weight)))
@@ -36,7 +37,8 @@ test_that("use, 1 candidate", {
 
   df <- est_evidences(
     fasta_filename = fasta_filename,
-    experiments = experiments
+    experiments = experiments,
+    evidence_filename = get_temp_evidence_filename()
   )
   expect_true("ess" %in% colnames(df))
   expect_true(!is.na(df$marg_log_lik))
@@ -55,13 +57,14 @@ test_that("use, 1 candidate, CBS tree prior that should give error", {
     "extdata", "test_output_3.fas", package = "pirouette"
   )
   experiment <- create_test_cand_experiment()
-  experiment$inference_model$tree_prior <- create_cbs_tree_prior()
+  experiment$inference_model$tree_prior <- beautier::create_cbs_tree_prior()
   experiments <- list(experiment)
 
   expect_error(
     est_evidences(
       fasta_filename = fasta_filename,
-      experiments = experiments
+      experiments = experiments,
+      evidence_filename = get_temp_evidence_filename()
     ),
     "'group_sizes_dimension' .* must be less than the number of taxa"
   )
@@ -93,7 +96,8 @@ test_that("cleans up", {
 
   df <- est_evidences(
     fasta_filename = fasta_filename,
-    experiments = experiments
+    experiments = experiments,
+    evidence_filename = get_temp_evidence_filename()
   )
 
   # Still no files exist, as they are deleted by est_evidences
@@ -121,7 +125,8 @@ test_that("abuse", {
     expect_error(
       est_evidences(
         fasta_filename = fasta_filename,
-        experiments = experiments
+        experiments = experiments,
+        evidence_filename = get_temp_evidence_filename()
       ),
       "BEAST2 not installed"
     )
@@ -133,7 +138,8 @@ test_that("abuse", {
   expect_error(
     est_evidences(
       fasta_filename = "nonsense",
-      experiments = experiments
+      experiments = experiments,
+      evidence_filename = get_temp_evidence_filename()
     ),
     "File 'fasta_filename' not found. Could not find file with path 'nonsense'"
   )
@@ -142,7 +148,8 @@ test_that("abuse", {
   expect_error(
     est_evidences(
       fasta_filename = fasta_filename,
-      experiments = "nonsense"
+      experiments = "nonsense",
+      evidence_filename = get_temp_evidence_filename()
     ),
     "'experiments' must be a list of one or more experiments"
   )
@@ -154,7 +161,8 @@ test_that("abuse", {
   expect_silent(
     est_evidences(
       fasta_filename = fasta_filename,
-      experiments = experiments
+      experiments = experiments,
+      evidence_filename = get_temp_evidence_filename()
     )
   )
 })

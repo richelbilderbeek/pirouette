@@ -8,7 +8,7 @@ test_that("simulated data", {
     create_test_gen_experiment(),
     create_test_cand_experiment()
   )
-  experiments[[1]]$inference_model$site_model <- create_gtr_site_model()
+  experiments[[1]]$inference_model$site_model <- beautier::create_gtr_site_model()
   testthat::expect_true(
     experiments[[1]]$inference_model$mcmc$chain_length ==
     experiments[[2]]$inference_model$mcmc$chain_length

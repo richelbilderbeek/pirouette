@@ -14,8 +14,8 @@ test_that("use", {
   if (rappdirs::app_dir()$os != "win") {
     # Also add a best_candidate experiment
     pir_params$experiments[[2]] <- create_test_cand_experiment(
-      inference_model = create_test_inference_model(
-        site_model = create_hky_site_model()
+      inference_model = beautier::create_test_inference_model(
+        site_model = beautier::create_hky_site_model()
       )
     )
     pir_params$evidence_filename <- get_temp_evidence_filename()

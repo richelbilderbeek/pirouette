@@ -11,7 +11,7 @@
 #' # c |  0.50,-1.00, 0.25, 0.25
 #' # g |  0.25, 0.25,-1.00, 0.50
 #' # t |  0.25, 0.25, 0.50,-1.00
-#' create_rate_matrix(site_model = create_hky_site_model())
+#' create_rate_matrix(site_model = beautier::create_hky_site_model())
 #' @noRd
 create_rate_matrix <- function(
   site_model,

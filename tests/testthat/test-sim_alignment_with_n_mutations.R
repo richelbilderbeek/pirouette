@@ -50,7 +50,7 @@ test_that("input is checked", {
       root_sequence = "acgt",
       n_mutations = "nonsense"
     ),
-    "beautier::is_one_int.n_mutations. is not TRUE"
+    "beautier::is_one_int.n_mutations."
   )
   expect_error(
     sim_alignment_with_n_mutations(

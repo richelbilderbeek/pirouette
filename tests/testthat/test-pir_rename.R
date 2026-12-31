@@ -40,7 +40,7 @@ test_that("filenames must change", {
   # Make all files to be local
   pir_params <- pir_rename(
     pir_params = pir_params,
-    rename_fun = get_remove_dir_fun()
+    rename_fun = beautier::get_remove_dir_fun()
   )
 
   flat_pir_params <- unlist(pir_params)
@@ -68,13 +68,13 @@ test_that("use", {
   testthat::expect_silent(
     pir_rename(
       pir_params = create_test_pir_params(),
-      rename_fun = get_remove_dir_fun()
+      rename_fun = beautier::get_remove_dir_fun()
     )
   )
   testthat::expect_silent(
     pir_rename(
       pir_params = create_test_pir_params(),
-      rename_fun = get_replace_dir_fun()
+      rename_fun = beautier::get_replace_dir_fun()
     )
   )
   testthat::expect_error(
