@@ -25,10 +25,13 @@ jobs:
         with:
           r-version: "4.4"
 
-      - uses: r-lib/actions/setup-pandoc@v1
+      - uses: r-lib/actions/setup-pandoc@v2
 
       - name: Install libgit2-dev
         run: sudo apt install -qq libgit2-dev
+
+      - name: Install libglpk-dev for igraph
+        run: sudo apt install -qq libglpk-dev
 
       - name: Install libmpfr-dev for Rmpfr
         run: sudo apt install -qq libmpfr-dev
