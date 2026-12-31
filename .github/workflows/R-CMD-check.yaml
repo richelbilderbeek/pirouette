@@ -20,7 +20,10 @@ jobs:
     steps:
       - uses: actions/checkout@v2
 
+      # 'pryr' does not compile on R 4.6
       - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.4"
 
       - uses: r-lib/actions/setup-pandoc@v1
 
